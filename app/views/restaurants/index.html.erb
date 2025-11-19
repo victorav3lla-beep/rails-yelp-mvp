@@ -1,0 +1,20 @@
+<div class="m-5 p-2" style="background-color: #92b8deff">
+<h3>Restaurants</h3>
+</div>
+<div id="restaurants" class="grid">
+  <div class="row m-5">
+  <% @restaurants.each do |restaurant| %>
+    <div class="card m-2 " style="width: 18rem;">
+      <div class="card-body">
+        <h5 class="card-title"><%= restaurant.name %></h5>
+        <p class="card-text"><%= restaurant.category %><%= restaurant.address %></p>
+        <a href="#"><%= link_to "Show this restaurant", restaurant , class: "btn btn-primary"%></a>
+      </div>
+    </div>
+  <% end %>
+  </div>
+</div>
+
+<div class="m-5" >
+<%= link_to "add a new restaurant", new_restaurant_path, class: "btn btn-success" %>
+</div>
